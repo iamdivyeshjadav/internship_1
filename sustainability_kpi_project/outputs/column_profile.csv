@@ -1,0 +1,11 @@
+,dtype,missing,unique,min,max
+row_id,int64,0,400000,0,399999
+date,str,0,730,01/01/2026,31/12/2025
+slot,int64,0,24,0,23
+site,str,0,30,S01,site 15
+meter,str,0,93,S01-DIE-A,S15-WIN-A
+resource,str,0,6,diesel,wind
+qty,float64,1284,92911,-125.405,1964.0
+unit,str,0,4,L,kWh
+ef,float64,0,5,0.0,2.68
+ef_year,str,0,2,FY2024-25,FY2025-26

@@ -1,0 +1,11 @@
+,,0
+source_tco2e,Grid power,4381.569996075001
+source_tco2e,Diesel,185.85049331999997
+source_tco2e,Petrol,70.88113725
+source_tco2e,Solar,0.0
+source_tco2e,Wind PPA,0.0
+scope_tco2e,Scope 1,256.73163057
+scope_tco2e,Scope 2,4381.569996075001
+driver_gap_kgm2,Electricity demand per m²,-16.023171573711313
+driver_gap_kgm2,Grid dependence,25.585510466686475
+driver_gap_kgm2,Fuel burn per m²,-2.07796307791593

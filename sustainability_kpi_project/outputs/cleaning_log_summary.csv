@@ -1,0 +1,10 @@
+rule,records,cell_changes
+date_format,3999,3999
+diesel_gap,1284,1284
+duplicate,325,325
+ef_year,39420,78840
+meter_id,13104,13104
+negative_sign,131,131
+site_name,4002,4002
+spike_x1000,35,35
+unit_mwh,1401,2802
